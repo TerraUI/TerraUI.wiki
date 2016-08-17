@@ -1,4 +1,13 @@
 ### UI Objects
+<details>
+  <summary>[[UIObject]]</summary>
+  <li>[Constructors](UIObject#constructors)</li>
+  <li><space><space><space>[Properties](UIObject#properties)</li>
+  <li>[Methods](UIObject#methods)</li>
+  <li>[Events](UIObject#events)</li>
+</details>
+
+
 * [[UIObject]]
  * [Constructors](UIObject#constructors)
  * [Properties](UIObject#properties)
