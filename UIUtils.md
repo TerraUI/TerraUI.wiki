@@ -59,4 +59,4 @@ Translate a given character based on the current shift, caps lock, or number loc
 * **Return value:** string
 * **Parameters:** char baseChar, bool shift, bool capsLock
 
-A helper function used by [TranslateAlphabetic](#TranslateAlphabetic) to translate a single character based on the current status of the shift and caps lock keys.
+A helper function used by [TranslateChar](#translatechar) to translate a single character based on the current status of the shift and caps lock keys.
