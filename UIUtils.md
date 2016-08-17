@@ -22,7 +22,7 @@ Determines whether any children of a given UIObject intersect the given rectangl
 
 ### PlaySound
 * **Return value:** void
-* **Parameters:** [[Sounds]] type, int x = -1, int y = -1, int style = 1
+* **Parameters:** [[Sounds]] type, (optional) int x, (optional) int y, (optional) int style
 
 A helper function used to call Main.PlaySound with a value from the [[Sounds]] enumeration. You can just call Main.PlaySound manually and cast the sound ID to an integer value.
 
