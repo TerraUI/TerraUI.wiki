@@ -1,39 +1,41 @@
 ### UI Objects
 <details>
   <summary>[[UIObject]]</summary>
-  <li>[Constructors](UIObject#constructors)</li>
-  <li><space><space><space>[Properties](UIObject#properties)</li>
-  <li>[Methods](UIObject#methods)</li>
-  <li>[Events](UIObject#events)</li>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIObject#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIObject#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIObject#methods)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Events](UIObject#events)<br/>
 </details>
-
-
-* [[UIObject]]
- * [Constructors](UIObject#constructors)
- * [Properties](UIObject#properties)
- * [Methods](UIObject#methods)
- * [Events](UIObject#events)
-* [[UIButton]]
- * [Constructors](UIButton#constructors)
- * [Properties](UIButton#properties)
- * [Methods](UIButton#methods)
-* [[UIItemSlot]]
- * [Constructors](UIItemSlot#constructors)
- * [Properties](UIItemSlot#properties)
- * [Methods](UIItemSlot#methods)
- * [Events](UIItemSlot#events)
-* [[UILabel]]
- * [Constructors](UILabel#constructors)
- * [Properties](UILabel#properties)
- * [Methods](UILabel#methods)
-* [[UIPanel]]
- * [Constructors](UIPanel#constructors)
- * [Properties](UIPanel#properties)
- * [Methods](UIPanel#methods)
-* [[UITextBox]]
- * [Constructors](UITextBox#constructors)
- * [Properties](UITextBox#properties)
- * [Methods](UITextBox#methods)
+<details>
+  <summary>[[UIButton]]</summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIButton#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIButton#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIButton#methods)<br/>
+</details>
+<details>
+  <summary>[[UIItemSlot]]</summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIItemSlot#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIItemSlot#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIItemSlot#methods)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Events](UIItemSlot#events)<br/>
+</details>
+<details>
+  <summary>[[UILabel]]</summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UILabel#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UILabel#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UILabel#methods)<br/>
+</details>
+<details>
+  <summary>[[UIPanel]]</summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIPanel#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIPanel#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIPanel#methods)<br/>
+</details>
+<details>
+  <summary>[[UITextBox]]</summary>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UITextBox#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Properties](UITextBox#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[Methods](UITextBox#methods)<br/>
 
 ### Utilities
 * [[Contexts]]
