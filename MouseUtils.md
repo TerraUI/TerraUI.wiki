@@ -1,54 +1,32 @@
-# MouseUtils
-The **MouseUtils** static class is a utility class used to access the current state of the mouse.
+# KeyboardUtils
+The **KeyboardUtils** static class is a utility class used to access the current state of the keyboard.
 
 ## Properties
 ### State
-* **Type:** MouseState
+* **Type:** KeyboardState
 
-A read-only value that retrieves the current mouse state (assigned by the last [UIUtils.UpdateInput()](UIUtils#updateinput) call).
+A read-only value that retrieves the current keyboard state (assigned by the last [UIUtils.UpdateInput()](UIUtils#updateinput) call).
 
 ### LastState
-* **Type:** MouseState
+* **Type:** KeyboardState
 
-A read-only value that retrieves the last mouse state (assigned by the last [UIUtils.UpdateInput()](UIUtils#updateinput) call).
-
-### Rectangle
-* **Type:** Rectangle
-
-A read-only value that retrieves a Rectangle representing the current mouse position.
-
-### Position
-* **Type:** Vector2
-
-A read-only value that retrieves a Vector2 representing the current mouse position.
+A read-only value that retrieves the last keyboard state (assigned by the last [UIUtils.UpdateInput()](UIUtils#updateinput) call).
 
 ## Functions
 ### JustPressed
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** Keys key
 
-Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button was just pressed.
+Returns whether the given key was just pressed based on the last state and current state.
 
 ### JustReleased
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** Keys key
 
-Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button was just released.
+Returns whether the given key was just released based on the last state and current state.
 
 ### HeldDown
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** Keys key
 
-Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button has been held down for more than one update cycle.
-
-### AnyButtonPressed
-* **Return value:** bool
-* **Parameters:** (optional) out [[MouseButtons]] pressedButton
-
-Checks if any mouse button has been pressed. If pressedButton is given, it will be assigned to the first pressed button in the [[MouseButtons]] enumeration.
-
-### AnyButtonReleased
-* **Return value:** bool
-* **Parameters:** (optional) out [[MouseButtons]] releasedButton
-
-Checks if any mouse button has been released. If releasedButton is given, it will be assigned to the first released button in the [[MouseButtons]] enumeration.
+Returns whether the given key has been held down for more than one update cycle.
