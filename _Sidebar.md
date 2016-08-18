@@ -21,6 +21,11 @@
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIPanel#constructors)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIPanel#properties)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIPanel#methods)
+* [[UIProgressBar]]<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIProgressBar#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIProgressBar#properties)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIProgressBar#methods)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Events](UIProgressBar#events)
 * [[UITextBox]]<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UITextBox#constructors)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UITextBox#properties)<br/>
