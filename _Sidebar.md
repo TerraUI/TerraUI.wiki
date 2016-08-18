@@ -9,8 +9,7 @@
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIButton#properties)
 * [[UIItemSlot]]<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIItemSlot#constructors)<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIItemSlot#properties)<br/>
-  &nbsp;&nbsp;&nbsp;&nbsp;[Methods](UIItemSlot#methods)
+  &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIItemSlot#properties)
 * [[UILabel]]<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UILabel#constructors)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UILabel#properties)<br/>
