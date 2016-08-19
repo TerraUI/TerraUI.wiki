@@ -1,10 +1,11 @@
 # UIButton
-The **UIButton** class implements a clickable button and is derived from [[UIObject]].
+The **UIButton** class implements a clickable button and is derived from [[UIObject]]. Override the [LeftClick](UIObject#leftclick) event to control what happens when the button is clicked.
 
 ## Constructors
 ```cs
-public UIButton(Vector2 position, Vector2 size, Action action, SpriteFont font, string text = "", byte borderWidth = 1, Texture2D backTexture = null, UIObject parent = null)
+public UIButton(Vector2 position, Vector2 size, SpriteFont font, string text = "", byte borderWidth = 1, Texture2D backTexture = null, UIObject parent = null)
 ```
+
 ## Properties
 ### Font
 * **Type:** SpriteFont
@@ -20,11 +21,6 @@ The text displayed on the button.
 * **Type:** Texture2D
 
 The texture used for the back of the button. If null, the BackColor value will be used.
-
-### Action
-* **Type:** Action
-
-The method that is called when the button is clicked.
 
 ### BorderWidth
 * **Type:** byte
