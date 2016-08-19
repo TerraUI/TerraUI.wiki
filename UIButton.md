@@ -1,5 +1,5 @@
 # UIButton
-The **UIButton** class implements a clickable button and is derived from [[UIObject]]. Override the [LeftClick](UIObject#leftclick) event to control what happens when the button is clicked.
+The **UIButton** class implements a clickable button and is derived from [[UIObject]]. Assign the [LeftClick](UIObject#leftclick) event to control what happens when the button is clicked.
 
 ## Constructors
 ```cs
