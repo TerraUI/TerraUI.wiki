@@ -3,7 +3,7 @@ The **UIObject** class is the base class that all UI elements are derived from.
 
 ## Constructors
 ```cs
-public UIObject(Vector2 position, Vector2 size, UIObject parent = null, bool allowFocus = true, bool acceptsKeyboardInput = false)
+public UIObject(Vector2 position, Vector2 size, UIObject parent = null, bool allowFocus = false, bool acceptsKeyboardInput = false)
 ```
 
 ## Properties
