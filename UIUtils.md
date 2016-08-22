@@ -14,6 +14,12 @@ The subdirectory that TerraUI is stored in, if it is not stored in your mod's ba
 _Example:_ Addons/TerraUI
 
 ## Functions
+### GetTexture
+* **Return value:** Texture2D
+* **Parameters:** string texture
+
+Returns a Texture2D with the specified name from the Textures directory.
+
 ### NoChildrenIntersect
 * **Return value:** void
 * **Parameters:** [[UIObject]] obj, Rectangle rect
