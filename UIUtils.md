@@ -16,53 +16,54 @@ _Example:_ Addons/TerraUI
 ## Functions
 ### GetTexture
 * **Return value:** Texture2D
-* **Parameters:** string texture
+* **Parameters:** string
 
 Returns a Texture2D with the specified name from the Textures directory.
 
 ### NoChildrenIntersect
-* **Return value:** void
-* **Parameters:** [[UIObject]] obj, Rectangle rect
+* **Parameters:** [[UIObject]], Rectangle
 
 Determines whether any children of a given UIObject intersect the given rectangle.
 
 ### PlaySound
-* **Return value:** void
-* **Parameters:** [[Sounds]] type, (optional) int x, (optional) int y, (optional) int style
+* **Parameters:** [[Sounds]], (optional) int, (optional) int, (optional) int
 
 A helper function used to call Main.PlaySound with a value from the [[Sounds]] enumeration. You can just call Main.PlaySound manually and cast the sound ID to an integer value.
 
 ### UpdateInput
-* **Return value:** void
-
 Update the mouse and keyboard states. Call this function after all UIObjects have finished updating.
 
 ### GetButtonState
 * **Return value:** ButtonState
-* **Parameters:** [[MouseButtons]] mouseButton, MouseState mouseState
+* **Parameters:** [[MouseButtons]], MouseState
 
 Gets the current state of a chosen mouse button using the [[MouseButtons]] enumeration.
 
 ### GetContextTexture
 * **Return value:** Texture2D
-* **Parameters:** [[Contexts]] context
+* **Parameters:** [[Contexts]]
 
 Retrieves an ItemSlot background texture based on the current context from the [[Contexts]] enumeration.
 
+### GetHoverText
+* **Return value:** string
+* **Parameters:** [[Contexts]]
+
+Gets the hover text of a [[UIItemSlot]] based on its context.
+
 ### SwitchItems
-* **Return value:** void
-* **Parameters:** ref Item item1, ref Item item2
+* **Parameters:** ref Item, ref Item
 
 Used to switch the mouse item and another given item.
 
 ### TranslateChar
 * **Return value:** string
-* **Parameters:** Keys key, bool shift, bool capsLock, bool numLock
+* **Parameters:** Keys, bool, bool, bool
 
 Translate a given character based on the current shift, caps lock, or number lock value.
 
 ### TranslateAlphabetic
 * **Return value:** string
-* **Parameters:** char baseChar, bool shift, bool capsLock
+* **Parameters:** char, bool, bool
 
 A helper function used by [TranslateChar](#translatechar) to translate a single character based on the current status of the shift and caps lock keys.
