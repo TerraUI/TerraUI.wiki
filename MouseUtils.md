@@ -28,19 +28,19 @@ Updates [State](#state) and [LastState](#laststate). Call during some PreUpdate(
 
 ### JustPressed
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** [[MouseButtons]]
 
 Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button was just pressed.
 
 ### JustReleased
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** [[MouseButtons]]
 
 Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button was just released.
 
 ### HeldDown
 * **Return value:** bool
-* **Parameters:** [[MouseButtons]] mouseButton
+* **Parameters:** [[MouseButtons]]
 
 Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the given mouse button has been held down for more than one update cycle.
 
