@@ -15,18 +15,18 @@ A read-only value that retrieves the last keyboard state (assigned by the last [
 ## Functions
 ### JustPressed
 * **Return value:** bool
-* **Parameters:** Keys key
+* **Parameters:** Keys
 
 Returns whether the given key was just pressed based on the last state and current state.
 
 ### JustReleased
 * **Return value:** bool
-* **Parameters:** Keys key
+* **Parameters:** Keys
 
 Returns whether the given key was just released based on the last state and current state.
 
 ### HeldDown
 * **Return value:** bool
-* **Parameters:** Keys key
+* **Parameters:** Keys
 
 Returns whether the given key has been held down for more than one update cycle.
