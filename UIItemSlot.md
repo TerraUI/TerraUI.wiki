@@ -51,3 +51,35 @@ Whether to scale the slot with the inventory's scale.
 * **Type:** Item
 
 The item shown in the slot.
+
+### Partner
+* **Type:** UIItemSlot
+
+A "partner" slot. Under certain circumstances, when the UIItemSlot is right-clicked, it will swap items with the partner slot.
+
+## Methods
+### Swap
+* **Parameters:** ref Item, ref Item
+
+Swaps two items, plays the Grab [sound](Sounds), and refreshes recipes.
+
+### ToggleVisibility
+Toggles the visibility of the item in the slot, if that item is visible on the player.
+
+### DefaultDrawBackground
+* **Parameters:** SpriteBatch
+
+Draws the background of the UIItemSlot like a regular ItemSlot.
+
+### DefaultDrawItem
+* **Parameters:** SpriteBatch
+
+Draws the item in the UIItemSlot like in a regular ItemSlot.
+
+### DrawTick
+* **Parameters:** SpriteBatch
+
+Draws the visibility tick inside the UIItemSlot if [HasTick()](#hastick) returns true.
+
+### HasTick
+Checks whether the UIItemSlot requires a visibility tick depending on its context.
