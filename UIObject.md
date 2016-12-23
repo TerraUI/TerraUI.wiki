@@ -49,81 +49,82 @@ Represents the parent UIObject of the current UIObject. Parents are passed as an
 
 ## Methods
 ### Update
-* **Return type:** void
-
 Update the UIObject. Call this in some PreUpdate() function.
 
 ### Handle
-* **Return type:** void
-
 Handle click events on the object. The object is first given [focus](#focus), then a default click function is called.
 
 ### DefaultLeftClick
-* **Return type:** void
-
 The default left click function.
 
 ### DefaultMiddleClick
-* **Return type:** void
-
 The default middle click function.
 
 ### DefaultRightClick
-* **Return type:** void
-
 The default right click function.
 
 ### DefaultXButton1Click
-* **Return type:** void
-
 The default [XButton1](MouseButtons#xbutton1) click function.
 
 ### DefaultXButton2Click
-* **Return type:** void
-
 The default [XButton2](MouseButtons#xbutton2) click function.
 
+### DefaultMouseDown
+The default [MouseDown](#mousedown) event.
+
+### DefaultMouseUp
+The default [MouseUp](#mouseup) event.
+
+### DefaultMouseEnter
+The defualt [MouseEnter](#mouseenter) event.
+
+### DefaultMouseLeave
+The default [MouseLeave](#mouseleave) event.
+
+### DefaultMouseHover
+The default [MouseHover](#mousehover) event.
+
 ### Draw
-* **Return type:** void
 * **Parameters:** SpriteBatch spriteBatch
 
 Draw the UIObject. Call after the interface is drawn, such as in PostDrawInterface().
 
 ### Focus
-* **Return type:** void
-
 Give the UIObject focus. When an object has focus, it captures keyboard and mouse input.
 
 ### Unfocus
-* **Return type:** void
-
 Take focus from the UIObject.
 
 ## Events
-### LeftClick
-* **Type:** [ClickHandler](Events#clickhandler)
+### Click
+* **Type:** [MouseClickEventHandler](Events#mouseclickeventhandler)
 
-Fires when the UIObject is clicked with the left mouse button.
+Fires when the UIObject is clicked.
 
-### MiddleClick
-* **Type:** [ClickHandler](Events#clickhandler)
+### MouseDown
+* **Type:** [MouseButtonEventHandler](Events#mousebuttoneventhandler)
 
-Fires when the UIObject is clicked with the middle mouse button.
+Fires when any mouse button is pressed over the UIObject.
 
-### RightClick
-* **Type:** [ClickHandler](Events#clickhandler)
+### MouseUp
+* **Type:** [MouseButtonEventHandler](Events#mousebuttoneventhandler)
 
-Fires when the UIObject is clicked with the right mouse button.
+Fires when any mouse button is released over the UIObject.
 
-### XButton1Click
-* **Type:** [ClickHandler](Events#clickhandler)
+### MouseEnter
+* **Type:** [MouseEventHandler](Events#mouseeventhandler)
 
-Fires when the UIObject is clicked with [XButton1](MouseButtons#xbutton1).
+Fires when the mouse enters the UIObject.
 
-### XButton2Click
-* **Type:** [ClickHandler](Events#clickhandler)
+### MouseLeave
+* **Type:** [MouseEventHandler](Events#mouseeventhandler)
 
-Fires when the UIObject is clicked with [XButton2](MouseButtons#xbutton2).
+Fires when the mouse leaves the UIObject.
+
+### MouseHover
+* **Type:** [MouseEventHandler](Events#mouseeventhandler)
+
+Fires every frame that the mouse is over the UIObject.
 
 ### LostFocus
 * **Type:** [FocusHandler](Events#focushandler)
