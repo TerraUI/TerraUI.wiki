@@ -23,6 +23,9 @@ A read-only value that retrieves a Rectangle representing the current mouse posi
 A read-only value that retrieves a Vector2 representing the current mouse position.
 
 ## Functions
+### UpdateState
+Updates [State](#state) and [LastState](#laststate). Call during some PreUpdate() function.
+
 ### JustPressed
 * **Return value:** bool
 * **Parameters:** [[MouseButtons]] mouseButton
@@ -43,12 +46,18 @@ Calls [UIUtils.GetButtonState](UIUtils#getbuttonstate) to determine whether the 
 
 ### AnyButtonPressed
 * **Return value:** bool
-* **Parameters:** (optional) out [[MouseButtons]] pressedButton
+* **Parameters:** (optional) out [[MouseButtons]]
 
-Checks if any mouse button has been pressed. If pressedButton is given, it will be assigned to the first pressed button in the [[MouseButtons]] enumeration.
+Checks if any mouse button has been pressed. If a parameter is given, it will be assigned to the first pressed button in the MouseButtons enumeration.
 
 ### AnyButtonReleased
 * **Return value:** bool
-* **Parameters:** (optional) out [[MouseButtons]] releasedButton
+* **Parameters:** (optional) out [[MouseButtons]]
 
-Checks if any mouse button has been released. If releasedButton is given, it will be assigned to the first released button in the [[MouseButtons]] enumeration.
+Checks if any mouse button has been released. If a parameter is given, it will be assigned to the first released button in the MouseButtons enumeration.
+
+### AnyButtonHeld
+* **Return value:** bool
+* **Parameters:** (optional) out [[MouseButtons]]
+
+Checks if any mouse button has been held down. If a parameter is given, it will be assigned to the first held down button in the MouseButtons enumeration.
