@@ -2,33 +2,48 @@
 TerraUI implements some custom event handler types.
 
 ## Delegates
-### FocusHandler
-* **Parameters:** [[UIObject]] sender
+### UIEventHandler
+* **Parameters:** [[UIObject]]
 
-Fires when a UIObject is given focus.
+A generic handler that can be used for a number of things, but is primarily for [GotFocus](UIObject#gotfocus) and [LostFocus](UIObject#lostfocus).
 
-### ClickHandler
-* **Parameters:** [[UIObject]] sender, [ClickEventArgs](#clickeventargs) e
+### MouseClickEventHandler
+* **Parameters:** [[UIObject]], [MouseButtonEventArgs](#mousebuttoneventargs)
 
-Fires when a UIObject is clicked with any mouse button.
+Used when the mouse is clicked over the UIObject.
 
-### StepHandler
-* **Parameters:** [[UIObject]] sender
+### MouseButtonEventHandler
+* **Parameters:** [[UIObject]], [MouseButtonEventArgs](#mousebuttoneventargs)
 
-Fires when a UIProgressBar's progress is changed.
+Used when a mouse button is pressed or released over the UIObject. Allows finer control over what happens when a UIObject is clicked.
+
+### MouseEventHandler
+* **Parameters:** [[UIObject]], [MouseEventArgs](#mouseeventargs)
+
+Used when the mouse intersects the UIObject. 
 
 ### DrawHandler
-* **Parameters:** [[UIObject]] sender, SpriteBatch spriteBatch
+* **Parameters:** [[UIObject]], SpriteBatch spriteBatch
 
-Fires when a [[UIObject]] is drawn.
+Used to control when and how a UIObject is drawn.
 
 ### ConditionHandler
-* **Parameters:** Item item
+* **Parameters:** Item
 
-Fires when the player attempts to put an item in a UIItemSlot.
+Used to control what items can go into a [[UIItemSlot]].
 
 ## EventArgs
-### ClickEventArgs
-* **Parameters:** Vector2 position
+### ValueChangedEventArgs
+* **Properties:** T PreviousValue, T Value
 
-Used in [ClickHandler](#ClickHandler). "Position" property is set to the mouse position at the time of the click.
+Used when the text or integer value of a [[UIObject]] is changed. Has a generic type.
+
+### MouseButtonEventArgs
+* **Properties:** [[MouseButtons]] Button, Vector2 Position
+
+Used when a mouse button is pressed or released over a [[UIObject]].
+
+### MouseEventArgs
+* **Properties:** Vector2 Position
+
+Used when the mouse intersects the [[UIObject]].
