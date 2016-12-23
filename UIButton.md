@@ -30,44 +30,14 @@ The width of the button's border.
 ### BackColor
 * **Type:** Color
 
-The normal background color.
-
-### HoverBackColor
-* **Type:** Color
-
-The background color when the mouse cursor is over the button.
-
-### ClickBackColor
-* **Type:** Color
-
-The background color when the button is clicked.
+The background color.
 
 ### BorderColor
 * **Type:** Color
 
-The normal border color.
-
-### HoverBorderColor
-* **Type:** Color
-
-The border color when the mouse cursor is over the button.
-
-### ClickBorderColor
-* **Type:** Color
-
-The border color when the button is clicked.
+The border color.
 
 ### TextColor
 * **Type:** Color
 
-The normal text color.
-
-### HoverTextColor
-* **Type:** Color
-
-The text color when the mouse cursor is over the button.
-
-### ClickTextColor
-* **Type:** Color
-
-The text color when the button is clicked.
+The text color.
