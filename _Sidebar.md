@@ -1,4 +1,4 @@
-### UI Objects
+### Objects
 * [[UIObject]]<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIObject#constructors)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIObject#properties)<br/>
@@ -26,11 +26,21 @@
   &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UITextBox#constructors)<br/>
   &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UITextBox#properties)
 
+### Panels
+* [[UIPanel]]<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Constructors](UIPanel#constructors)<br/>
+  &nbsp;&nbsp;&nbsp;&nbsp;[Properties](UIPanel#properties)<br/>
+
 ### Utilities
-* [[Contexts]]
+* [[BaseTextureDrawing]]
 * [[Events]]
 * [[KeyboardUtils]]
 * [[MouseUtils]]
-* [[Sounds]]
 * [[UIColors]]
 * [[UIUtils]]
+
+### Enums
+* [[Alignments]]
+* [[Contexts]]
+* [[MouseButtons]]
+* [[Sounds]]
