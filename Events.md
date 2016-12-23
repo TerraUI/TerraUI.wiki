@@ -23,7 +23,7 @@ Used when a mouse button is pressed or released over the UIObject. Allows finer 
 Used when the mouse intersects the UIObject. 
 
 ### DrawHandler
-* **Parameters:** [[UIObject]], SpriteBatch spriteBatch
+* **Parameters:** [[UIObject]], SpriteBatch
 
 Used to control when and how a UIObject is drawn.
 
