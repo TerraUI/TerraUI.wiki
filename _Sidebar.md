@@ -40,7 +40,6 @@
 * [[UIUtils]]
 
 ### Enums
-* [[Alignments]]
 * [[Contexts]]
 * [[MouseButtons]]
 * [[Sounds]]
