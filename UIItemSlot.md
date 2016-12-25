@@ -3,7 +3,7 @@ The **UIItemSlot** class implements a custom item slot and is derived from [[UIO
 
 ## Constructors
 ```cs
-public UIItemSlot(Vector2 position, int size = 52, Contexts context = Contexts.InventoryItem, UIObject parent = null, ConditionHandler conditions = null, DrawHandler drawBackground = null, DrawHandler drawItem = null, DrawHandler postDrawItem = null, bool drawAsNormalItemSlot = false, bool scaleToInventory = false)
+public UIItemSlot(Vector2 position, int size = 52, Contexts context = Contexts.InventoryItem, UIObject parent = null, ConditionHandler conditions = null, DrawHandler drawBackground = null, DrawHandler drawItem = null, DrawHandler postDrawItem = null, bool drawAsNormalSlot = false, bool scaleToInventory = false)
 ```
 
 ## Properties
@@ -32,7 +32,7 @@ Method called after the item in the slot is drawn.
 
 Whether the item in the slot is visible on the player character.
 
-### DrawAsNormalItemSlot
+### DrawAsNormalSlot
 * **Type:** bool
 
 Whether to draw the slot as a normal item slot.
